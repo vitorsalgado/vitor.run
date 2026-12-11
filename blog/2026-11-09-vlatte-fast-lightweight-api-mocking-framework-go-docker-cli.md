@@ -13,16 +13,16 @@ tags:
   - vlatte
 ---
 
-Recently, I've published [VLatte](https://vlatte.dev/), an **API Mocking Framework** written in **Go**, and this article offers an introduction to its key capabilities.
+Recently, I published [VLatte](https://vlatte.dev/), an **API Mocking Framework** written in **Go**, and this article introduces its key capabilities.
 
 > Check the project repository on [GitHub](https://github.com/caffeine-projects/vlatte).
 
 ## VLatte
 
-It is common for applications to depend on external APIs with different shapes for many reasons. For example, a mobile application depending on APIs for its data, microservices that interact with each other, an application relying on third-party services for different reasons, and many more scenarios. This presents a series of challenges for development and testing.  
-This is where **Mock Servers** can help. Mock Servers are powerful tools that allows simulating the behaviour of real APIs in a controlled environment.
+Applications often depend on external APIs with different shapes for many reasons. For example, a mobile application depending on APIs for its data, microservices that interact with each other, an application relying on third-party services for different reasons, and many more scenarios. This presents a series of challenges for development and testing.  
+This is where **Mock Servers** can help. Mock Servers are powerful tools that allow simulating the behavior of real APIs in a controlled environment.
 
-**VLatte** is a fast, lightweight and feature-rich API Mocking Framework, written in Go, that allows simulating real APIs in local Go tests and in any environment using a **CLI** tool or **Docker**.
+**VLatte** is a fast, lightweight, and feature-rich API Mocking Framework, written in Go, that allows simulating real APIs in local Go tests and in any environment using a **CLI** tool or **Docker**.
 
 ### Key Features
 
@@ -41,7 +41,7 @@ This is where **Mock Servers** can help. Mock Servers are powerful tools that al
 
 VLatte can be used mainly in two ways: as a standalone executable where API mocks can be configured through files, and as a programmatic API mocking library for **Go** tests.
 
-VLatte offers a friendly programmatic API to express how different endpoints should behave and gives you an easy, and efficient way to assert that the mocked endpoints were called as expected. Check the example below:
+VLatte offers a friendly programmatic API to express how different endpoints should behave and gives you an easy and efficient way to assert that the mocked endpoints were called as expected. Check the example below:
 
 ```go
 func TestCharge(t *testing.T) {
@@ -96,7 +96,7 @@ response:
 
 We could use libraries like [Testify](https://github.com/stretchr/testify#mock-package) to mock the payment client when testing code that calls it. It would work, but it could leave important logic untested, depending on how the code is structured.
 
-By pointing the client to a mock server, like VLatte, we can check that it sends the expected request data and that it reads the response properly. The client uses its usual HTTP code, while the test stays fast and deterministic because we control the response locally.
+By pointing the client to a mock server like VLatte, we can verify it sends the expected request data and reads the response correctly. The client uses its usual HTTP code, while the test stays fast and deterministic because we control the response locally.
 
 ### CLI and Docker
 
@@ -295,7 +295,7 @@ bidi:
 
 ## Simulating a Fault Network
 
-VLatte can simulate different fault network behavior, like high latency, malformed responses, different bandwidths, and more.  
+VLatte can simulate different fault-network behavior, such as high latency, malformed responses, different bandwidths, and more.  
 Check more in the docs: [Faults](https://vlatte.dev/http/faults).
 
 ### Fault Example
@@ -312,7 +312,7 @@ m.MustMock(
 
 ## Replies
 
-A **Reply** decides what a mock responds for a matched request. 
+A **Reply** decides what a mock responds with for a matched request. 
 
 To try a YAML example with the CLI, save it as `testdata/vlatte/_mocks/reply.mock.yaml` and start VLatte from the directory containing `testdata`. To serve several files together, give each one a different name ending in `.mock.yaml`.
 
@@ -340,7 +340,7 @@ response:
 
 ### Sequence
 
-Reply in sequence different responses. Use `OnSequenceEnded` to configure a reply for when the sequence ends.
+Reply in sequence with different responses. Use `OnSequenceEnded` to configure a reply for when the sequence ends.
 
 ```go
 m.MustMock(
@@ -364,7 +364,7 @@ response_sequence:
 
 ### Random
 
-Replies random responses from a given set.  
+Replies with random responses from a given set.  
 A fixed seed lets you repeat the same sequence of outcomes when you restart the mock.
 
 ```go
