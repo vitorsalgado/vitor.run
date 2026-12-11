@@ -5,14 +5,16 @@ date: 2026-02-08
 description: Trekking de 125km no Circuito O no Parque Nacional Torres Del Paine, Patagônia Chilena
 language: PT-BR
 draft: true
-cover: torres-del-paine.jpeg
-cover_caption: Torres del Paine National Park, Chile
 tags:
   - travel
   - trekking
   - chile
   - patagonia
 ---
+
+![Torres del Paine National Park, Chile](./assets/torres-del-paine.jpeg)
+
+*Torres del Paine National Park, Chile*
 
 Nas minhas férias de Dezembro 2024 e Janeiro 2025, decidi que iria me desconectar e faria uma viagem de aventura **sozinho** por dois destinos incrivéis na Améria do Sul: trekking ao **Monte Roraima** e o trekking pelo **Circuito O** no **Parque Nacional Torresl del Paine**.  
 Aqui eu vou contar um pouco da minha viagem pelas Torres del Paine, um dos lugares mais incríveis que eu já conheci.
@@ -24,20 +26,20 @@ O circuito "W" possui cerca de 80km, enquanto o "O" pode chegar a 125km.
 
 A cidade mais próxima ao parque é **Puerto Natales**, uma cidade pacata mas bastante turística. Há diversas opções de hospedagens, restaurantes, e há diversas lojas de equipamentos de montanha. Vale a pena reservar pelo menos um dia para passear pela cidade.
 
-![Muelle Histórico](blog/assets/puerto-natales-pier.jpeg)
+![Muelle Histórico](./assets/puerto-natales-pier.jpeg)
 
 A comida no geral era muito boa, porém, bastante cara. É possível encontrar alguns lugares bons com uma comida mais "caseira" e mais barata.
 
 A orla oferece uma vista muito bonita das montanhas ao fundo e é possível encontrar algumas esculturas interessantes, como o Monumento de La Mano.
 
-![Manumento de La Mano](blog/assets/puerto-natales-la-mano.jpeg)
+![Manumento de La Mano](./assets/puerto-natales-la-mano.jpeg)
 
 ## Como Chegar
 
 A melhor opção é voar. De Santiago, existem duas opções: voar direto a Puerto Natales ou voar a Punta Arenas e tomar um ônibus para Puerto Natales, uma viagem que pode demorar até 3 horas.  
 Vale a pena conhecer Punta Arenas. Existem vários lugares bonitos nos arredores e também é possível conhecer o Estreito de Magalhães, que une os oceanos Pacífico e Atlântico.
 
-![Aeroporto](blog/assets/puerto-natales-aeropuerto.jpeg)
+![Aeroporto](./assets/puerto-natales-aeropuerto.jpeg)
 
 ### Como Chegar ao Parque
 

@@ -1,6 +1,6 @@
 ---
 title: VLatte — API Mocking Framework
-slug: vlatte-fast-lightweight-mocking-api-framework-go-docker-cli
+slug: vlatte-fast-lightweight-api-mocking-framework-go-docker-cli
 date: 2026-12-11
 description: Fast and Lightweight API Mocking Framework Written in Go
 language: EN
