@@ -13,7 +13,7 @@ tags:
   - vlatte
 ---
 
-Recently, I published [VLatte](https://vlatte.dev/), an **API Mocking Framework** written in **Go**, and this article introduces its key capabilities.
+Recently, I published [VLatte](https://vlatte.dev/), an **API Mocking Framework** written in **Go**.
 
 > Check the project repository on [GitHub](https://github.com/caffeine-projects/vlatte).
 
